@@ -15,7 +15,7 @@ app.use(express.json());
 app.use("/api/customers", customerRoutes);
 app.use("/api/loyalty", loyaltyRoutes);
 app.use("/api/messages", messageRoutes);
-
+// health route added
 app.get("/api/health", (req, res) => {
   res.json({ status: "ok" });
 });
