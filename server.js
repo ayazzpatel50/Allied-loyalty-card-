@@ -16,6 +16,10 @@ app.use("/api/customers", customerRoutes);
 app.use("/api/loyalty", loyaltyRoutes);
 app.use("/api/messages", messageRoutes);
 
+app.get("/api/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
 app.use(errorHandler);
 
 const port = process.env.PORT || 4000;
