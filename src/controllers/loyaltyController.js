@@ -14,7 +14,7 @@ export async function addStampHandler(req, res, next) {
       card.reward_redeemed = true;
     }
 
-    res.json(card);
+    res.json({ card });
   } catch (err) {
     next(err);
   }
@@ -24,7 +24,7 @@ export async function getCardHandler(req, res, next) {
   try {
     const { id } = req.params;
     const card = await getCardByCustomerId(id);
-    res.json(card);
+res.json({ card });
   } catch (err) {
     next(err);
   }
